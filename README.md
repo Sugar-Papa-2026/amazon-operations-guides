@@ -5,3 +5,10 @@
 ## 教程目录
 
 - [亚马逊 SP-API、Amazon Ads API 授权与 GitHub 部署手册](guides/amazon-api-authorization-and-github.md) · 从申请权限和配置凭证，到通过 GitHub Actions 定时生成报表。
+
+## 课程转写
+
+- [于新｜亚马逊广告课程](courses/yuxin/%E4%BA%8E%E6%96%B0%E4%BA%9A%E9%A9%AC%E9%80%8A%E5%B9%BF%E5%91%8A%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95.md) · 14 集口播转写及目录。
+- [糖果果老伴 AMZ｜亚马逊运营课程](courses/tangguoguo-amz/%E7%B3%96%E6%9E%9C%E6%9E%9C%E8%80%81%E4%BC%B4AMZ%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95.md) · 115 集口播转写及目录。
+
+课程稿保留 Obsidian 双链。
