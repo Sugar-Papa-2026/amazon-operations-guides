@@ -12,3 +12,7 @@
 - [糖果果老伴 AMZ｜亚马逊运营课程](courses/tangguoguo-amz/%E7%B3%96%E6%9E%9C%E6%9E%9C%E8%80%81%E4%BC%B4AMZ%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95.md) · 115 集口播转写及目录。
 
 课程稿保留 Obsidian 双链。
+
+## 配套 Skill
+
+- [于新｜AMC 分析 Skill](skills/yx-amazon-amc) · 亚马逊广告课程第 13 集配套。
