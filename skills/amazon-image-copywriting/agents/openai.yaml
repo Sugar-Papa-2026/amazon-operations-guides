@@ -1,0 +1,4 @@
+interface:
+  display_name: "亚马逊图片文案"
+  short_description: "逐图策划、改写与审核美国站商品副图和 A+ 英文短文案"
+  default_prompt: "使用 $amazon-image-copywriting 审核这套图片，保留原图号，判断哪些图适合无字，给出可直接排版的美式英文和中文修改理由。"

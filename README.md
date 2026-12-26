@@ -4,6 +4,7 @@
 
 ## 教程目录
 
+- [亚马逊 Listing 图片设计与排序](guides/amazon-listing-image-principles.md) · 按买家的购买问题规划图位。
 - [亚马逊 SP-API、Amazon Ads API 授权与 GitHub 部署手册](guides/amazon-api-authorization-and-github.md) · 从申请权限和配置凭证，到通过 GitHub Actions 定时生成报表。
 
 ## 课程转写
@@ -16,3 +17,4 @@
 ## 配套 Skill
 
 - [于新｜AMC 分析 Skill](skills/yx-amazon-amc) · 亚马逊广告课程第 13 集配套。
+- [亚马逊商品图片文案 Skill](skills/amazon-image-copywriting/SKILL.md) · 副图与 A+ 英文短文案，含 [FACES 示例](skills/amazon-image-copywriting/references/faces.md) 和 [审核清单](skills/amazon-image-copywriting/references/review.md)。
